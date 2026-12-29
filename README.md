@@ -1,10 +1,22 @@
-<img src="https://cdn.prod.website-files.com/69392d16f357c9cfa12ff251/69392d2fa90d12c390b889ce_Cloud%20Maven%20Logo.avif" alt="Cloud Maven, Inc logo" width="220">
+<img src="58-head.gif" alt="Cloud Maven, Inc: cloud loan origination software demo checklist, with the title typing itself" width="100%">
 
 # Cloud loan origination software: a 30-question demo checklist
 
 **Short answer:** good cloud loan origination software takes one application from intake to funding without anyone typing the same data twice. These 30 questions test that on screen.
 
 Use one real loan product and a recent application. Mark each question **Yes**, **No** or **Partly**, and ask the vendor to show the step, not describe it.
+
+<img src="58-flow.png" alt="Infographic of the stages to check in a loan origination software demo: intake, verification, credit policy, decision, documents and handoff" width="720">
+
+## Described or shown on screen?
+
+| Stage | What a description sounds like | What to ask to see |
+|---|---|---|
+| Intake | "Borrowers apply online" | Save a half-finished form, return to it and submit it |
+| Verification | "Checks are connected" | A credit report and an OFAC screen, dated, in the loan file |
+| Credit decision | "Your rules can be set up" | Your team changes one rule, then finds the record of the change |
+| Documents | "Agreements are generated" | An agreement built from your template, with its open conditions |
+| Handoff | "It flows into servicing" | A funded loan with its repayment schedule and nothing retyped |
 
 ## 1. Application intake
 - [ ] Can a borrower apply online, save the form and return later?
